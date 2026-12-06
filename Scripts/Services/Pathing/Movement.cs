@@ -663,7 +663,7 @@ namespace Server.Movement
         {
             if (p is Mobile m)
             {
-                return !m.Alive || m.Body.BodyID == 0x3DBb || m.IsDeadBondedPet;
+                return !m.Alive || m.Body.BodyID == 0x3DB || m.IsDeadBondedPet;
             }
 
             return true;
